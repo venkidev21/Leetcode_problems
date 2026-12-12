@@ -5,8 +5,9 @@ class Solution {
         }
         Arrays.sort(nums);
         long pro=(long)nums[nums.length-1]* nums[nums.length-2];
-        long prot=(long)nums[nums.length-1]* nums[nums.length-2]*nums[nums.length-3];
-        long rpro=(long)pro*100000L;
-        return prot>rpro?prot:rpro;
+        // long prot=(long)nums[nums.length-1]* nums[nums.length-2]*nums[nums.length-3];
+        // long rpro=(long)pro*;
+        // return prot>rpro?prot:rpro;
+        return pro*100000L;
     }
 }
